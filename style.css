@@ -1,0 +1,23 @@
+body {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: medium;
+    margin: 10px;
+    padding: 0;
+}
+h3 {
+    line-height: 1;
+}
+input {
+    border-color: rgb(0, 0, 0);
+    border-style: groove;
+}
+button {
+    border-color: green;
+    font-family: 'Courier New', Courier, monospace;
+}
+.calculator {
+    font-size: 10%;
+}
+.screen {
+    width: 20%;
+}

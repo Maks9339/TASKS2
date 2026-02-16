@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Задания JS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h3>1. Подсчёт суммы</h3>
+    <input type="text" id="sumInput" placeholder="10 20 abc 5">
+    <button onclick="calculateSmartSum()">Посчитать</button>
+    <div id="sumResult"></div>
+    <hr>
+
+    <h3>3. Сжатие строки (RLE)</h3>
+    <input type="text" id="rleInput" placeholder="aaabbcccc">
+    <button onclick="compressRLE()">Сжать</button>
+    <div id="rleResult"></div>
+    <hr>
+
+    <h3>5. Генератор пароля</h3>
+    Длина: <input type="number" id="passLen" value="12" min="8" max="24">
+    <button onclick="generatePass()">Создать</button>
+    <div id="passResult"></div>
+    <hr>
+
+    <h3>7. Таймер экзамена</h3>
+    <input type="time" id="timeInput" value="00:30">
+    <button onclick="startTimeCountdown()">Старт</button>
+    <button onclick="stopTimer()">Стоп</button>
+    <button onclick="resetTimer()">Сброс</button>
+    <h1 id="display">00:00:00</h1>
+    <hr>
+
+    <h3>8. Поиск по странице</h3>
+    <input type="text" id="searchInput" oninput="searchText()" placeholder="Введите слово для поиска...">
+    <div id="searchArea">
+        Я изучаю JavaScript. Это мощный язык программирования. JavaScript позволяет делать страницы живыми.
+    </div>
+    <hr>
+
+    <h3>9. Калькулятор</h3>
+    <input type="text" id="screen" readonly style="font-size: 24px; text-align: right; width: 200px;"><br><br>
+    <div class="calculator">
+        <button onclick="clearScreen()">C</button>
+        <button onclick="addToScreen('/')">/</button><br>
+        <button onclick="addToScreen('7')">7</button>
+        <button onclick="addToScreen('8')">8</button>
+        <button onclick="addToScreen('9')">9</button>
+        <button onclick="addToScreen('*')">*</button><br>
+        <button onclick="addToScreen('4')">4</button>
+        <button onclick="addToScreen('5')">5</button>
+        <button onclick="addToScreen('6')">6</button>
+        <button onclick="addToScreen('-')">-</button><br>
+        <button onclick="addToScreen('1')">1</button>
+        <button onclick="addToScreen('2')">2</button>
+        <button onclick="addToScreen('3')">3</button>
+        <button onclick="addToScreen('+')">+</button><br>
+        <button onclick="addToScreen('0')">0</button>
+        <button onclick="calculate()">=</button>
+    </div>
+    <hr>
+
+    <h3>10. Таблица оценок</h3>
+    <table border="1" id="gradesTable">
+        <tr>
+            <th>Студент</th>
+            <th>Мат</th>
+            <th>Физ</th>
+            <th>Средний</th>
+            <th>Удалить</th>
+        </tr>
+        <tr>
+            <td>Иван</td>
+            <td class="grade">5</td>
+            <td class="grade">4</td>
+            <td class="avg">0</td>
+            <td><button onclick="confirmDelete(this)">X</button></td>
+        </tr>
+    </table>
+
+        <h3>11. FIZZBUZZ</h3>
+        <input type="number" id="fbLimit" value="30">
+        <button onclick="runFizzBuzz()">Запустить FizzBuzz</button>
+        <div id="fbResult"></div>
+    <hr>
+
+    <h3>12. Drag & Drop список</h3>
+    <ul id="dragList">
+        <li draggable="true">Задача №1</li>
+        <li draggable="true">Задача №2</li>
+        <li draggable="true">Задача №3</li>
+    </ul>
+
+    <div id="deleteModal">
+            <p>Точно удалить запись?</p>
+            <button id="btnYes">Да</button>
+            <button onclick="closeModal()">Нет</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
